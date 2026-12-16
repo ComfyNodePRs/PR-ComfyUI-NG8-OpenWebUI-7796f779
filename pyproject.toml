@@ -1,0 +1,18 @@
+
+[project]
+name = "ng8-openwebui"
+version = "1.0.0"
+description = "Prompt enhancement with Open WebUI models, skills and optional image batches."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Network-Guy8/ComfyUI-NG8-OpenWebUI"
+Documentation = "https://github.com/Network-Guy8/ComfyUI-NG8-OpenWebUI#readme"
+"Bug Tracker" = "https://github.com/Network-Guy8/ComfyUI-NG8-OpenWebUI/issues"
+
+[tool.comfy]
+PublisherId = "network-guy8"
+DisplayName = "NG8 Open WebUI"
+Icon = ""
